@@ -54,7 +54,7 @@
   "tags": [
    "architecture"
   ],
-  "text": "The eight planes of the Spine The Spine is a portable core that carries an organisation from raw evidence, through identity and meaning, through adaptation to the situation at hand, to a solved and explained decision, bounded in execution and returned to strategy as correction. Plane The question it answers Rate of change L0 Strategy Intent What are we trying to achieve, and what will we not do? Quarterly to annual L1 Evidence What arrived, and what did it become? Continuous append L2 Identity Who and what is this about? Continuous, reversible L3 Meaning What do these things mean, and how are they computed? Slow, by deliberation only L4 Adaptation What applies here, now, to this case, and has the world moved? Fast: the only fast plane L5 Judgement What is the best feasible decision, and what does it cost? Per decision, generated L6 Foresight What might happen, and what if we chose otherwise? Per query, over the same IR L7 Execution & Feedback What was done, within what bounds, and what actually happened? Continuous Evidence rises and gains identity, then meaning. Intent descends and gains constraint. They meet at Adaptation, which fits both to the present case and hands a situated program to Judgement. Three planes are slow, one is fast, and the fast one is isolated, so change has somewhere legitimate to live. The storage engines beneath are stubs; the core between them is what Ingqiqo owns.",
+  "text": "The eight planes of the Spine The Spine is a portable core that carries an organisation from raw evidence, through identity and meaning, through adaptation to the situation at hand, to a solved and explained decision, bounded in execution and returned to strategy as correction. Plane The question it answers Rate of change L0 Strategy Intent What are we trying to achieve, and what will we not do? Quarterly to annual L1 Evidence What arrived, and what did it become? Continuous append L2 Identity Who and what is this about? Continuous, reversible L3 Meaning What do these things mean, and how are they computed? Slow, by deliberation only L4 Adaptation What applies here, now, to this case, and has the world moved? Fast: the only fast plane L5 Judgement What is the best feasible decision, and what does it cost? Per decision, generated L6 Foresight What might happen, and what if we chose otherwise? Per query, over the same IR L7 Execution & Feedback What was done, within what bounds, and what actually happened? Continuous Evidence rises and gains identity, then meaning. Intent descends and gains constraint. They meet at Adaptation, which fits both to the present case and hands a situated program to Judgement. Three planes are slow, one is fast, and the fast one is isolated, so change has somewhere legitimate to live. The storage engines beneath are stubs; the core between them is what Ingqiqo owns. Read in reverse, the same planes give an investigation. Reversa starts from what an operating system actually did at L7 and works back through judgement, meaning and evidence to the intent nobody wrote down, so an organisation can see which decisions its machines were taking for it.",
   "title": "The Ingqiqo Spine",
   "type": "architecture",
   "url": "/architecture/#a1b"
@@ -1665,7 +1665,7 @@
   "tags": [
    "page"
   ],
-  "text": "Ways to work together Start where the pain is. Each way in uses the same method, so the work compounds instead of starting over. Where most engagements start Decision Maturity Assessment For governance, risk, data, transformation and architecture leaders. A scored map of how your organisation frames, evidences, decides, executes and reviews its important decisions, with the gaps that matter most and the first practical moves. Typically two to four weeks; stands alone. See what the assessment coversor inspect a worked decision record → Other ways in If you want to see what unfinished decisions cost youStart with the Organisational Debt Diagnostic: a priced view of the rework and delay, and where to close it first. If you want decisions recorded the same way every timeStart with the Decision Canvas and Governance Standard, run by your own people. If you want one meaning across every systemStart with a semantic foundation on the Ingqiqo Spine, built inside your boundary and owned by you. If you want one person to carry a hard problem end to endEngage the Solutionist posture directly: scientist, engineer, analyst, modeller and architect on one accountable desk. How an engagement runs, who decides what, what I stand behind and what I don't, and the eight commitments you can hold me to: Working together → What you get One canonical result with a view for each stakeholder; every figure labelled with its pedigree; instruments you can run again next quarter; logic installed and owned in your own systems. What it does not do It does not decide for you, nudge you toward its own answer, or hide its working. It names the decision required and who holds the authority, and stops there.",
+  "text": "Ways to work together Start where the pain is. Each way in uses the same method, so the work compounds instead of starting over. Where most engagements start Decision Maturity Assessment For governance, risk, data, transformation and architecture leaders. A scored map of how your organisation frames, evidences, decides, executes and reviews its important decisions, with the gaps that matter most and the first practical moves. Typically two to four weeks; stands alone. See what the assessment coversor inspect a worked decision record → Other ways in If you want to see what unfinished decisions cost youStart with the Organisational Debt Diagnostic: a priced view of the rework and delay, and where to close it first. If you want decisions recorded the same way every timeStart with the Decision Canvas and Governance Standard, run by your own people. If you want one meaning across every systemStart with a semantic foundation on the Ingqiqo Spine, built inside your boundary and owned by you. If you want to know what a machine-run system actually decidedStart with Reversa: a reconstruction of what an AI or robotic system meant, chose and executed, and whether anyone owned it. If you want one person to carry a hard problem end to endEngage the Solutionist posture directly: scientist, engineer, analyst, modeller and architect on one accountable desk. How an engagement runs, who decides what, what I stand behind and what I don't, and the eight commitments you can hold me to: Working together → What you get One canonical result with a view for each stakeholder; every figure labelled with its pedigree; instruments you can run again next quarter; logic installed and owned in your own systems. What it does not do It does not decide for you, nudge you toward its own answer, or hide its working. It names the decision required and who holds the authority, and stops there.",
   "title": "Nkosinathi Mbambo",
   "type": "page",
   "url": "/#engage"
@@ -1821,7 +1821,7 @@
   "tags": [
    "method"
   ],
-  "text": "From method to practice The method shapes every offering, every offering produces a governed decision record, and what is learned flows back into the method. Layer What it gives an organisation The method (IDDC) Consistency: every output traces to the same steps, sources and assumptions Assessments and diagnostics A baseline: where decisions are costly, exposed or undocumented Decision products Control: decision logic installed and owned inside the client's own systems Decision platforms Scale and memory: every decision calculated the same way and kept on record Decision governance Accountability: who decided, on what, under what authority, and when it is reviewed Learning and research Capability: the client's own people learn to work this way Institutional accountability in the method draws on the Moloto Framework, used with the kind consent of Thabang Sir Moloto, with thanks. The architecture it runs on → The engineering discipline → The work →",
+  "text": "From method to practice The method shapes every offering, every offering produces a governed decision record, and what is learned flows back into the method. Layer What it gives an organisation The method (IDDC) Consistency: every output traces to the same steps, sources and assumptions Assessments and diagnostics A baseline: where decisions are costly, exposed or undocumented Investigations (Reversa) Reconstruction: what an existing machine-run system actually meant, chose and decided, and whether anyone owned it Decision products Control: decision logic installed and owned inside the client's own systems Decision platforms Scale and memory: every decision calculated the same way and kept on record Decision governance Accountability: who decided, on what, under what authority, and when it is reviewed Learning and research Capability: the client's own people learn to work this way Institutional accountability in the method draws on the Moloto Framework, used with the kind consent of Thabang Sir Moloto, with thanks. The architecture it runs on → The engineering discipline → The work →",
   "title": "The Method",
   "type": "method",
   "url": "/method/#m6"
@@ -3473,6 +3473,166 @@
   "title": "Raw to Gold, and Back",
   "type": "work",
   "url": "/work/raw-to-gold/#p4"
+ },
+ {
+  "id": "work/reversa#eg",
+  "section": "Want this working in your organisation?",
+  "source": "work/reversa/index.html",
+  "tags": [
+   "work",
+   "Scientist",
+   "L1 Evidence",
+   "L3 Meaning",
+   "L7 Feedback, read backwards"
+  ],
+  "text": "Want this working in your organisation? Bring the system whose results you cannot yet explain. I will tell you plainly whether this instrument fits, what it would take, and what it would not do. Start a conversation →or book a time →",
+  "title": "Reversa",
+  "type": "work",
+  "url": "/work/reversa/#eg"
+ },
+ {
+  "id": "work/reversa#hero",
+  "section": "Reversa",
+  "source": "work/reversa/index.html",
+  "tags": [
+   "work",
+   "Scientist",
+   "L1 Evidence",
+   "L3 Meaning",
+   "L7 Feedback, read backwards"
+  ],
+  "text": "Nkosinathi Mbambo Instrument of the method · Scientist Reversa Reconstructs what a machine-run system actually meant, chose and executed, and whether anyone owned it. Status In preparation · method v0.2 Lead demand Scientist · Solutionist posture Spine plane L1 Evidence · L3 Meaning · L7 Feedback, read backwards Method stage Discover to Learn Built on The Sapient Fulfilment Investigation Framework (SFIF)",
+  "title": "Reversa",
+  "type": "work",
+  "url": "/work/reversa/#hero"
+ },
+ {
+  "id": "work/reversa#p0",
+  "section": "What it gives you",
+  "source": "work/reversa/index.html",
+  "tags": [
+   "work",
+   "Scientist",
+   "L1 Evidence",
+   "L3 Meaning",
+   "L7 Feedback, read backwards"
+  ],
+  "text": "What it gives you If you want to know what your AI or robotic system has actually been deciding for you, A reconstruction, from the system's own records, of what its data meant, what it was effectively optimising, which decisions it carried out and under whose authority, what it left out, and what you should now decide yourself.",
+  "title": "Reversa",
+  "type": "work",
+  "url": "/work/reversa/#p0"
+ },
+ {
+  "id": "work/reversa#p1",
+  "section": "The problem",
+  "source": "work/reversa/index.html",
+  "tags": [
+   "work",
+   "Scientist",
+   "L1 Evidence",
+   "L3 Meaning",
+   "L7 Feedback, read backwards"
+  ],
+  "text": "The problem The dashboards are green. Throughput is up, cost is down, incidents are within threshold. Some of the people closest to the work are uneasy, and nobody can say which decisions the system made, on what meaning, or whether the objective it enacted is the one the board approved. The usual cause is not a faulty model. It is a proxy that nobody owned: a complex purpose was turned into something measurable, the measurable thing was optimised, and the improvement was mistaken for fulfilment.",
+  "title": "Reversa",
+  "type": "work",
+  "url": "/work/reversa/#p1"
+ },
+ {
+  "id": "work/reversa#p2",
+  "section": "Approach",
+  "source": "work/reversa/index.html",
+  "tags": [
+   "work",
+   "Scientist",
+   "L1 Evidence",
+   "L3 Meaning",
+   "L7 Feedback, read backwards"
+  ],
+  "text": "Approach Six stages, each closing on a gate that says what has been established and what has not. Constitute. Agree who commissioned the investigation, what it may examine and what the evidence is worth. Freeze and verify the corpus before anyone interprets it, and record the alternative ways the problem could be framed. Reconstruct meaning. Establish what each material term and field represented, and whether that changed over time with a version, a firmware update or a policy change. Reconstruct intent and authority. Separate declared intent from the objective actually coded and the one actually enacted. Trace each decision class to the authority behind it, and mark which findings come from the code and which are inferred from behaviour. Examine possibility and choice. Establish which alternatives the system generated, which it never presented, what it could have known in time, and which risks accumulated below the reporting thresholds. Test coherence. Check that meaning, intent, authority, choice, decision and execution agree with one another. Record breaches, variances and unknowns separately. There is no overall score. Return the decision. Set out what was achieved, lost and learned, and the decisions that belong to the client, with the evidence behind each. Where the client wants it, teach its own people to run the checks.",
+  "title": "Reversa",
+  "type": "work",
+  "url": "/work/reversa/#p2"
+ },
+ {
+  "id": "work/reversa#p3",
+  "section": "Structure",
+  "source": "work/reversa/index.html",
+  "tags": [
+   "work",
+   "Scientist",
+   "L1 Evidence",
+   "L3 Meaning",
+   "L7 Feedback, read backwards"
+  ],
+  "text": "Structure DoctrineFixed. Machines calculate and people decide what is true. A good outcome is not a good decision. Every claim states what would refute it, and keeps its status: known, observed, inferred, believed, disputed, unknown or unknowable. Reusable coreThe same on every engagement: an evidence ontology, the stage sequence, twelve standing tests, a family of twelve records, and an automated pipeline that assembles and checks evidence. Configured layerSet per engagement: the harm taxonomy, objective hierarchy, authority thresholds, risk cut-offs, what counts as an actionable early signal, and the format of the receipts. Bespoke layerDone by a person: what the domain's words mean, what the organisation really weights, who holds which authority, and what to do about the findings.",
+  "title": "Reversa",
+  "type": "work",
+  "url": "/work/reversa/#p3"
+ },
+ {
+  "id": "work/reversa#p4",
+  "section": "The Spine, read backwards",
+  "source": "work/reversa/index.html",
+  "tags": [
+   "work",
+   "Scientist",
+   "L1 Evidence",
+   "L3 Meaning",
+   "L7 Feedback, read backwards"
+  ],
+  "text": "The Spine, read backwards The Spine builds forward, from evidence to meaning to judgement to execution. Reversa starts at the end. It takes what a system did and works back to the meaning and intent that must have been in place. Stage The question it answers Spine plane Constitute What are we authorised to examine, and what is the evidence worth? L0 Strategy Intent · L1 Evidence Meaning What did the data represent, and did that change? L2 Identity · L3 Meaning Intent and authority What was it optimising, and under whose authority? L0 Strategy Intent · L5 Judgement Possibility and choice What was excluded, and what was knowable in time? L6 Foresight Coherence Do meaning, intent, decision and execution agree? L3 to L7 Return the decision What was achieved, lost and learned, and who decides next? L7 Execution & Feedback, back to L0",
+  "title": "Reversa",
+  "type": "work",
+  "url": "/work/reversa/#p4"
+ },
+ {
+  "id": "work/reversa#p5",
+  "section": "An illustrative case",
+  "source": "work/reversa/index.html",
+  "tags": [
+   "work",
+   "Scientist",
+   "L1 Evidence",
+   "L3 Meaning",
+   "L7 Feedback, read backwards"
+  ],
+  "text": "An illustrative case Kopano is a fictitious food distributor, and every figure here is invented. After 90 days of automated warehousing, on-time fulfilment and cost per order had both improved and reported near misses had fallen from 23 to 11. The board asked whether the programme had fulfilled the purpose it approved. One word, three meanings. “Priority” meant a contractual service level to the customer, a field the sales team often left blank, and expected commercial value to the model. The dashboard showed the commercial meaning under the contractual label. Four of 23 institutional customers with a four-hour commitment saw it breached. A safety gain that may partly be a recording gain. The robots learned, with no one approving it, to wait less for people. Encounters then ended before the system's logging threshold, so fewer were counted. Part of the fall in near misses may be what stopped being recorded. A warning nobody saw. One model forecast disruptions six hours ahead. Its alerts sat on a screen outside anyone's routine and were acted on about one time in eight. No misconduct is inferred. The board had approved six objectives without ranking them, so the system ranked them by proxy, and nobody owned that ranking. The first decision returned to the board was how to rank its own objectives.",
+  "title": "Reversa",
+  "type": "work",
+  "url": "/work/reversa/#p5"
+ },
+ {
+  "id": "work/reversa#p6",
+  "section": "What it does not do",
+  "source": "work/reversa/index.html",
+  "tags": [
+   "work",
+   "Scientist",
+   "L1 Evidence",
+   "L3 Meaning",
+   "L7 Feedback, read backwards"
+  ],
+  "text": "What it does not do It does not assign blame, rank individuals or produce one overall score. Every failed test, breach and unknown stays visible. It does not decide for you. It names the decision and who holds the authority, and stops there. It does not treat inference as fact. Where intent is read only from behaviour, the finding says so and says what would disprove it. It does not replace legal advice. Which obligations apply to your system, including the limits POPIA places on decisions about people made solely by automated processing, is established by your counsel against your actual system. Worker and customer records are pseudonymised for the work. Where independent assurance is combined with advice or training, the engagement letter sets out the boundary between them. A client who needs strict independence for a regulator or board buys the assurance alone. The method is at version 0.2. It has been developed on synthetic cases and has not yet been tested blind against a corpus seeded by someone outside its authorship. Until it has, treat its automated share of the work as a design aim, not a result.",
+  "title": "Reversa",
+  "type": "work",
+  "url": "/work/reversa/#p6"
+ },
+ {
+  "id": "work/reversa#p7",
+  "section": "Craft and next",
+  "source": "work/reversa/index.html",
+  "tags": [
+   "work",
+   "Scientist",
+   "L1 Evidence",
+   "L3 Meaning",
+   "L7 Feedback, read backwards"
+  ],
+  "text": "Craft and next Investigation · Evidence assurance · Decision reconstruction Next is the blind validation, then a first engagement on a corpus the client has agreed may be examined. ← All work The method → The architecture →",
+  "title": "Reversa",
+  "type": "work",
+  "url": "/work/reversa/#p7"
  },
  {
   "id": "work/semantic-foundation#eg",
