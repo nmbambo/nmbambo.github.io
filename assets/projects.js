@@ -159,6 +159,20 @@ window.PROJECTS = [
   },
   {
     "group": "instrument",
+    "plane": "L1 Evidence · L3 Meaning · L7 Feedback",
+    "name": "Reversa",
+    "discipline": "Scientist",
+    "summary": "Reconstructs what a machine-run system actually meant, chose and executed, and whether anyone owned it.",
+    "status": "In preparation",
+    "stack": [
+      "Investigation",
+      "Evidence assurance",
+      "Decision reconstruction"
+    ],
+    "url": "work/reversa/"
+  },
+  {
+    "group": "instrument",
     "plane": "L1 Evidence · L5 Judgement",
     "name": "The Employer Report",
     "discipline": "Analyst",
